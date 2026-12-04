@@ -1,0 +1,256 @@
+nfl_id,position_group,combine_position,draft_year,n_plays,outcome,actual,predicted_oof
+55884,Pass catchers (WR/TE),WR,2023,1365,"Separation at throw, yd vs. route/alignment avg",0.0308,-0.0594
+55885,Pass catchers (WR/TE),WR,2023,1122,"Separation at throw, yd vs. route/alignment avg",-0.2201,-0.0026
+55887,Pass catchers (WR/TE),WR,2023,1288,"Separation at throw, yd vs. route/alignment avg",-0.0014,0.235
+55900,Pass catchers (WR/TE),TE,2023,602,"Separation at throw, yd vs. route/alignment avg",-0.0118,-0.0588
+55904,Pass catchers (WR/TE),WR,2023,709,"Separation at throw, yd vs. route/alignment avg",-0.2832,-0.1092
+55915,Pass catchers (WR/TE),WR,2023,773,"Separation at throw, yd vs. route/alignment avg",0.1213,0.1391
+55920,Pass catchers (WR/TE),WR,2023,621,"Separation at throw, yd vs. route/alignment avg",-0.0522,0.0579
+55928,Pass catchers (WR/TE),WR,2023,604,"Separation at throw, yd vs. route/alignment avg",0.439,0.0135
+55934,Pass catchers (WR/TE),WR,2023,637,"Separation at throw, yd vs. route/alignment avg",0.2733,0.3805
+55938,Pass catchers (WR/TE),WR,2023,549,"Separation at throw, yd vs. route/alignment avg",0.243,0.183
+55939,Pass catchers (WR/TE),WR,2023,798,"Separation at throw, yd vs. route/alignment avg",-0.1619,-0.0046
+55943,Pass catchers (WR/TE),TE,2023,785,"Separation at throw, yd vs. route/alignment avg",0.1644,-0.0708
+55958,Pass catchers (WR/TE),TE,2023,413,"Separation at throw, yd vs. route/alignment avg",-0.3515,-0.0079
+55959,Pass catchers (WR/TE),WR,2023,1300,"Separation at throw, yd vs. route/alignment avg",0.0141,-0.087
+55965,Pass catchers (WR/TE),WR,2023,1227,"Separation at throw, yd vs. route/alignment avg",0.1992,0.1824
+55990,Pass catchers (WR/TE),WR,2023,163,"Separation at throw, yd vs. route/alignment avg",1.2915,0.256
+55998,Pass catchers (WR/TE),WR,2023,206,"Separation at throw, yd vs. route/alignment avg",0.1576,0.2689
+56012,Pass catchers (WR/TE),TE,2023,245,"Separation at throw, yd vs. route/alignment avg",0.1995,-0.0936
+56027,Pass catchers (WR/TE),TE,2023,181,"Separation at throw, yd vs. route/alignment avg",-0.1666,-0.2212
+56036,Pass catchers (WR/TE),TE,2023,191,"Separation at throw, yd vs. route/alignment avg",0.0038,-0.0428
+56040,Pass catchers (WR/TE),TE,2023,353,"Separation at throw, yd vs. route/alignment avg",-0.0639,-0.1187
+56042,Pass catchers (WR/TE),WR,2023,1200,"Separation at throw, yd vs. route/alignment avg",-0.2986,-0.0494
+56052,Pass catchers (WR/TE),WR,2023,712,"Separation at throw, yd vs. route/alignment avg",-0.2197,-0.0234
+56056,Pass catchers (WR/TE),WR,2023,534,"Separation at throw, yd vs. route/alignment avg",0.1708,-0.0214
+56060,Pass catchers (WR/TE),WR,2023,180,"Separation at throw, yd vs. route/alignment avg",-0.1015,0.0484
+56062,Pass catchers (WR/TE),WR,2023,469,"Separation at throw, yd vs. route/alignment avg",0.0903,-0.1656
+56070,Pass catchers (WR/TE),WR,2023,697,"Separation at throw, yd vs. route/alignment avg",-0.0552,-0.0395
+56071,Pass catchers (WR/TE),WR,2023,1087,"Separation at throw, yd vs. route/alignment avg",-0.2379,-0.0407
+56075,Pass catchers (WR/TE),WR,2023,828,"Separation at throw, yd vs. route/alignment avg",0.2519,0.2254
+56084,Pass catchers (WR/TE),WR,2023,43,"Separation at throw, yd vs. route/alignment avg",-0.5246,-0.0447
+56109,Pass catchers (WR/TE),WR,2023,280,"Separation at throw, yd vs. route/alignment avg",0.0106,-0.1954
+56118,Pass catchers (WR/TE),WR,2023,125,"Separation at throw, yd vs. route/alignment avg",-0.1253,-0.1147
+56220,Pass catchers (WR/TE),WR,2023,248,"Separation at throw, yd vs. route/alignment avg",0.1836,-0.0425
+56248,Pass catchers (WR/TE),WR,2023,166,"Separation at throw, yd vs. route/alignment avg",0.2529,-0.0421
+56400,Pass catchers (WR/TE),TE,2023,139,"Separation at throw, yd vs. route/alignment avg",-0.0062,0.0289
+56471,Pass catchers (WR/TE),WR,2023,279,"Separation at throw, yd vs. route/alignment avg",0.1494,0.0075
+56541,Pass catchers (WR/TE),WR,2023,120,"Separation at throw, yd vs. route/alignment avg",-0.1155,-0.0854
+56559,Pass catchers (WR/TE),WR,2023,129,"Separation at throw, yd vs. route/alignment avg",0.2658,0.006
+57130,Pass catchers (WR/TE),WR,2024,786,"Separation at throw, yd vs. route/alignment avg",-0.1152,-0.0971
+57144,Pass catchers (WR/TE),WR,2024,844,"Separation at throw, yd vs. route/alignment avg",-0.1139,-0.1611
+57152,Pass catchers (WR/TE),WR,2024,493,"Separation at throw, yd vs. route/alignment avg",-0.0453,-0.1257
+57153,Pass catchers (WR/TE),WR,2024,695,"Separation at throw, yd vs. route/alignment avg",-0.1333,-0.0921
+57154,Pass catchers (WR/TE),WR,2024,516,"Separation at throw, yd vs. route/alignment avg",-0.3281,-0.1123
+57155,Pass catchers (WR/TE),WR,2024,855,"Separation at throw, yd vs. route/alignment avg",-0.1351,-0.0098
+57158,Pass catchers (WR/TE),WR,2024,195,"Separation at throw, yd vs. route/alignment avg",-0.4933,-0.0838
+57173,Pass catchers (WR/TE),WR,2024,426,"Separation at throw, yd vs. route/alignment avg",0.0482,-0.1714
+57174,Pass catchers (WR/TE),TE,2024,150,"Separation at throw, yd vs. route/alignment avg",0.1633,0.0538
+57201,Pass catchers (WR/TE),WR,2024,85,"Separation at throw, yd vs. route/alignment avg",-0.598,0.0401
+57203,Pass catchers (WR/TE),TE,2024,114,"Separation at throw, yd vs. route/alignment avg",0.0562,-0.0574
+57205,Pass catchers (WR/TE),WR,2024,138,"Separation at throw, yd vs. route/alignment avg",0.1478,0.14
+57213,Pass catchers (WR/TE),WR,2024,369,"Separation at throw, yd vs. route/alignment avg",0.2816,-0.0769
+57221,Pass catchers (WR/TE),WR,2024,262,"Separation at throw, yd vs. route/alignment avg",0.187,-0.0406
+57222,Pass catchers (WR/TE),TE,2024,450,"Separation at throw, yd vs. route/alignment avg",0.213,0.0344
+57223,Pass catchers (WR/TE),WR,2024,647,"Separation at throw, yd vs. route/alignment avg",0.2442,0.265
+57228,Pass catchers (WR/TE),TE,2024,626,"Separation at throw, yd vs. route/alignment avg",-0.0923,-0.006
+57231,Pass catchers (WR/TE),WR,2024,30,"Separation at throw, yd vs. route/alignment avg",-0.1781,-0.1568
+57234,Pass catchers (WR/TE),WR,2024,58,"Separation at throw, yd vs. route/alignment avg",0.1762,0.0048
+57242,Pass catchers (WR/TE),TE,2024,473,"Separation at throw, yd vs. route/alignment avg",0.0949,-0.0691
+57244,Pass catchers (WR/TE),TE,2024,175,"Separation at throw, yd vs. route/alignment avg",-0.0206,0.0552
+57256,Pass catchers (WR/TE),WR,2024,56,"Separation at throw, yd vs. route/alignment avg",-0.2345,0.4155
+57263,Pass catchers (WR/TE),WR,2024,33,"Separation at throw, yd vs. route/alignment avg",0.1376,0.2926
+57277,Pass catchers (WR/TE),WR,2024,192,"Separation at throw, yd vs. route/alignment avg",-0.2499,-0.1472
+57291,Pass catchers (WR/TE),WR,2024,72,"Separation at throw, yd vs. route/alignment avg",-0.0542,0.0137
+57304,Pass catchers (WR/TE),WR,2024,507,"Separation at throw, yd vs. route/alignment avg",0.4405,0.0432
+57305,Pass catchers (WR/TE),WR,2024,122,"Separation at throw, yd vs. route/alignment avg",-0.418,-0.0831
+57336,Pass catchers (WR/TE),WR,2024,323,"Separation at throw, yd vs. route/alignment avg",-0.0282,-0.0722
+57355,Pass catchers (WR/TE),WR,2024,441,"Separation at throw, yd vs. route/alignment avg",0.2505,-0.1469
+57361,Pass catchers (WR/TE),WR,2024,30,"Separation at throw, yd vs. route/alignment avg",0.7219,0.0731
+57366,Pass catchers (WR/TE),TE,2024,46,"Separation at throw, yd vs. route/alignment avg",-0.3906,-0.0061
+57565,Pass catchers (WR/TE),WR,2024,180,"Separation at throw, yd vs. route/alignment avg",-0.0546,0.1274
+57606,Pass catchers (WR/TE),WR,2024,467,"Separation at throw, yd vs. route/alignment avg",-0.0474,-0.0135
+57649,Pass catchers (WR/TE),TE,2024,171,"Separation at throw, yd vs. route/alignment avg",-0.1632,-0.062
+58239,Pass catchers (WR/TE),WR,2025,314,"Separation at throw, yd vs. route/alignment avg",-0.1949,-0.0635
+58244,Pass catchers (WR/TE),WR,2025,208,"Separation at throw, yd vs. route/alignment avg",0.1829,-0.0272
+58247,Pass catchers (WR/TE),TE,2025,276,"Separation at throw, yd vs. route/alignment avg",-0.0162,-0.1145
+58251,Pass catchers (WR/TE),TE,2025,157,"Separation at throw, yd vs. route/alignment avg",-0.3937,-0.0855
+58263,Pass catchers (WR/TE),WR,2025,155,"Separation at throw, yd vs. route/alignment avg",-0.354,0.1054
+58272,Pass catchers (WR/TE),TE,2025,371,"Separation at throw, yd vs. route/alignment avg",-0.223,-0.0295
+58274,Pass catchers (WR/TE),WR,2025,142,"Separation at throw, yd vs. route/alignment avg",0.0422,0.134
+58275,Pass catchers (WR/TE),WR,2025,256,"Separation at throw, yd vs. route/alignment avg",-0.248,-0.0024
+58279,Pass catchers (WR/TE),WR,2025,258,"Separation at throw, yd vs. route/alignment avg",0.1532,-0.1152
+58284,Pass catchers (WR/TE),WR,2025,174,"Separation at throw, yd vs. route/alignment avg",0.0579,0.0897
+58308,Pass catchers (WR/TE),WR,2025,339,"Separation at throw, yd vs. route/alignment avg",0.0892,0.0856
+58313,Pass catchers (WR/TE),WR,2025,192,"Separation at throw, yd vs. route/alignment avg",-0.4074,0.0234
+58315,Pass catchers (WR/TE),WR,2025,178,"Separation at throw, yd vs. route/alignment avg",0.4691,-0.0363
+58325,Pass catchers (WR/TE),TE,2025,199,"Separation at throw, yd vs. route/alignment avg",0.0135,0.1255
+58333,Pass catchers (WR/TE),WR,2025,156,"Separation at throw, yd vs. route/alignment avg",0.1759,0.1766
+58341,Pass catchers (WR/TE),WR,2025,401,"Separation at throw, yd vs. route/alignment avg",0.0062,-0.2229
+58363,Pass catchers (WR/TE),WR,2025,60,"Separation at throw, yd vs. route/alignment avg",-0.1634,-0.0641
+58368,Pass catchers (WR/TE),TE,2025,112,"Separation at throw, yd vs. route/alignment avg",0.0627,-0.0228
+58370,Pass catchers (WR/TE),TE,2025,316,"Separation at throw, yd vs. route/alignment avg",-0.199,-0.1702
+58378,Pass catchers (WR/TE),TE,2025,75,"Separation at throw, yd vs. route/alignment avg",0.1598,-0.025
+58413,Pass catchers (WR/TE),WR,2025,68,"Separation at throw, yd vs. route/alignment avg",0.5662,0.2271
+58440,Pass catchers (WR/TE),WR,2025,250,"Separation at throw, yd vs. route/alignment avg",0.4649,0.1758
+58447,Pass catchers (WR/TE),WR,2025,162,"Separation at throw, yd vs. route/alignment avg",-0.3005,0.1067
+59278,Pass catchers (WR/TE),WR,2025,288,"Separation at throw, yd vs. route/alignment avg",0.2671,0.3804
+55870,Offensive line,OL,2023,1593,Pressure prob. allowed vs. alignment avg,0.017,-0.0114
+55874,Offensive line,OL,2023,1743,Pressure prob. allowed vs. alignment avg,-0.0051,-0.0018
+55875,Offensive line,OL,2023,1661,Pressure prob. allowed vs. alignment avg,0.0274,0.0021
+55878,Offensive line,OL,2023,1223,Pressure prob. allowed vs. alignment avg,-0.0025,0.0007
+55891,Offensive line,OL,2023,1714,Pressure prob. allowed vs. alignment avg,-0.0207,0.0016
+55901,Offensive line,OL,2023,1350,Pressure prob. allowed vs. alignment avg,-0.005,0.0045
+55903,Offensive line,OL,2023,1586,Pressure prob. allowed vs. alignment avg,-0.0058,0.0015
+55913,Offensive line,OL,2023,1312,Pressure prob. allowed vs. alignment avg,0.0023,0.0087
+55922,Offensive line,OL,2023,1397,Pressure prob. allowed vs. alignment avg,0.0199,0.0056
+55924,Offensive line,OL,2023,1663,Pressure prob. allowed vs. alignment avg,0.0038,0.0087
+55927,Offensive line,OL,2023,926,Pressure prob. allowed vs. alignment avg,-0.0058,0.028
+55930,Offensive line,OL,2023,687,Pressure prob. allowed vs. alignment avg,0.0069,0.0126
+55968,Offensive line,OL,2023,196,Pressure prob. allowed vs. alignment avg,0.0462,-0.0001
+55971,Offensive line,OL,2023,386,Pressure prob. allowed vs. alignment avg,0.0465,-0.0043
+55973,Offensive line,OL,2023,1202,Pressure prob. allowed vs. alignment avg,-0.015,-0.0072
+55976,Offensive line,OL,2023,773,Pressure prob. allowed vs. alignment avg,0.0041,0.0122
+55982,Offensive line,OL,2023,543,Pressure prob. allowed vs. alignment avg,0.001,0.0054
+55987,Offensive line,OL,2023,211,Pressure prob. allowed vs. alignment avg,0.0423,0.0076
+56021,Offensive line,OL,2023,93,Pressure prob. allowed vs. alignment avg,0.0176,0.001
+56034,Offensive line,OL,2023,311,Pressure prob. allowed vs. alignment avg,0.0418,-0.002
+56055,Offensive line,OL,2023,173,Pressure prob. allowed vs. alignment avg,0.0309,0.0079
+56066,Offensive line,OL,2023,749,Pressure prob. allowed vs. alignment avg,-0.0019,-0.0029
+56450,Offensive line,OL,2023,540,Pressure prob. allowed vs. alignment avg,-0.0448,0.0096
+56572,Offensive line,OL,2023,204,Pressure prob. allowed vs. alignment avg,0.0331,-0.0073
+57126,Offensive line,OL,2024,718,Pressure prob. allowed vs. alignment avg,-0.033,0.0046
+57128,Offensive line,OL,2024,1038,Pressure prob. allowed vs. alignment avg,0.0204,0.0107
+57135,Offensive line,OL,2024,1061,Pressure prob. allowed vs. alignment avg,-0.0107,-0.0078
+57141,Offensive line,OL,2024,592,Pressure prob. allowed vs. alignment avg,-0.045,-0.0062
+57150,Offensive line,OL,2024,754,Pressure prob. allowed vs. alignment avg,-0.0213,0.0043
+57165,Offensive line,OL,2024,734,Pressure prob. allowed vs. alignment avg,0.0026,0.0026
+57172,Offensive line,OL,2024,1047,Pressure prob. allowed vs. alignment avg,-0.026,0.0137
+57176,Offensive line,OL,2024,705,Pressure prob. allowed vs. alignment avg,-0.0495,0.0005
+57180,Offensive line,OL,2024,310,Pressure prob. allowed vs. alignment avg,0.0216,0.0019
+57183,Offensive line,OL,2024,920,Pressure prob. allowed vs. alignment avg,0.0027,0.006
+57184,Offensive line,OL,2024,727,Pressure prob. allowed vs. alignment avg,-0.0109,0.0032
+57189,Offensive line,OL,2024,57,Pressure prob. allowed vs. alignment avg,0.0303,0.0073
+57194,Offensive line,OL,2024,983,Pressure prob. allowed vs. alignment avg,-0.0145,-0.0095
+57198,Offensive line,OL,2024,1169,Pressure prob. allowed vs. alignment avg,0.0303,-0.0115
+57202,Offensive line,OL,2024,105,Pressure prob. allowed vs. alignment avg,-0.003,-0.0123
+57207,Offensive line,OL,2024,1182,Pressure prob. allowed vs. alignment avg,-0.0082,0.0081
+57224,Offensive line,OL,2024,322,Pressure prob. allowed vs. alignment avg,0.0349,0.018
+57238,Offensive line,OL,2024,693,Pressure prob. allowed vs. alignment avg,-0.0015,0.0049
+57240,Offensive line,OL,2024,1041,Pressure prob. allowed vs. alignment avg,-0.006,0.0153
+57262,Offensive line,OL,2024,66,Pressure prob. allowed vs. alignment avg,-0.0039,0.0168
+57283,Offensive line,OL,2024,37,Pressure prob. allowed vs. alignment avg,-0.0492,0.0055
+57297,Offensive line,OL,2024,57,Pressure prob. allowed vs. alignment avg,-0.0358,0.0241
+57299,Offensive line,OL,2024,208,Pressure prob. allowed vs. alignment avg,0.039,0.0042
+57310,Offensive line,OL,2024,41,Pressure prob. allowed vs. alignment avg,-0.0003,0.0033
+57330,Offensive line,OL,2024,401,Pressure prob. allowed vs. alignment avg,-0.0065,0.0021
+57337,Offensive line,OL,2024,479,Pressure prob. allowed vs. alignment avg,0.0002,-0.0029
+57353,Offensive line,OL,2024,198,Pressure prob. allowed vs. alignment avg,0.032,0.0105
+57374,Offensive line,OL,2024,376,Pressure prob. allowed vs. alignment avg,0.0366,-0.0019
+58206,Offensive line,OL,2025,432,Pressure prob. allowed vs. alignment avg,0.0331,-0.0229
+58209,Offensive line,OL,2025,585,Pressure prob. allowed vs. alignment avg,-0.0023,-0.0026
+58211,Offensive line,OL,2025,617,Pressure prob. allowed vs. alignment avg,0.0091,0.0064
+58214,Offensive line,OL,2025,549,Pressure prob. allowed vs. alignment avg,-0.0203,0.007
+58220,Offensive line,OL,2025,495,Pressure prob. allowed vs. alignment avg,-0.0385,0.0112
+58226,Offensive line,OL,2025,401,Pressure prob. allowed vs. alignment avg,0.0332,0.017
+58231,Offensive line,OL,2025,541,Pressure prob. allowed vs. alignment avg,-0.0099,-0.0039
+58242,Offensive line,OL,2025,495,Pressure prob. allowed vs. alignment avg,-0.007,0.0118
+58253,Offensive line,OL,2025,598,Pressure prob. allowed vs. alignment avg,-0.029,-0.0058
+58259,Offensive line,OL,2025,218,Pressure prob. allowed vs. alignment avg,0.0426,0.0039
+58261,Offensive line,OL,2025,248,Pressure prob. allowed vs. alignment avg,-0.0331,0.0061
+58262,Offensive line,OL,2025,584,Pressure prob. allowed vs. alignment avg,-0.0223,0.0095
+58286,Offensive line,OL,2025,566,Pressure prob. allowed vs. alignment avg,-0.0004,0.0088
+58300,Offensive line,OL,2025,445,Pressure prob. allowed vs. alignment avg,0.0205,0.0135
+58303,Offensive line,OL,2025,164,Pressure prob. allowed vs. alignment avg,0.0004,-0.0005
+58332,Offensive line,OL,2025,159,Pressure prob. allowed vs. alignment avg,0.0005,0.0026
+58358,Offensive line,OL,2025,295,Pressure prob. allowed vs. alignment avg,0.0129,-0.0002
+58359,Offensive line,OL,2025,194,Pressure prob. allowed vs. alignment avg,0.0766,0.0059
+58373,Offensive line,OL,2025,49,Pressure prob. allowed vs. alignment avg,-0.0119,0.0095
+58454,Offensive line,OL,2025,248,Pressure prob. allowed vs. alignment avg,0.0297,-0.0002
+58946,Offensive line,OL,2025,42,Pressure prob. allowed vs. alignment avg,0.0105,0.0067
+58987,Offensive line,OL,2025,100,Pressure prob. allowed vs. alignment avg,0.0089,0.0053
+55867,Defensive line,DL,2023,1609,Get-off time (s) vs. alignment avg,-0.1272,0.0319
+55877,Defensive line,DL,2023,755,Get-off time (s) vs. alignment avg,-0.0179,0.0104
+55879,Defensive line,DL,2023,1109,Get-off time (s) vs. alignment avg,-0.021,0.0086
+55905,Defensive line,DL,2023,114,Get-off time (s) vs. alignment avg,-0.0808,-0.0086
+55911,Defensive line,DL,2023,1178,Get-off time (s) vs. alignment avg,0.0211,0.0125
+55914,Defensive line,DL,2023,1003,Get-off time (s) vs. alignment avg,0.0341,0.0396
+55918,Defensive line,DL,2023,991,Get-off time (s) vs. alignment avg,0.0159,0.0322
+55919,Defensive line,DL,2023,1486,Get-off time (s) vs. alignment avg,0.0079,0.0344
+55929,Defensive line,DL,2023,297,Get-off time (s) vs. alignment avg,0.025,-0.0136
+55942,Defensive line,DL,2023,1501,Get-off time (s) vs. alignment avg,0.0172,-0.0428
+55947,Defensive line,DL,2023,1420,Get-off time (s) vs. alignment avg,-0.0225,-0.0097
+55963,Defensive line,DL,2023,72,Get-off time (s) vs. alignment avg,-0.0143,0.0742
+55974,Defensive line,DL,2023,532,Get-off time (s) vs. alignment avg,-0.0327,0.0156
+55975,Defensive line,DL,2023,511,Get-off time (s) vs. alignment avg,-0.089,-0.0033
+55988,Defensive line,DL,2023,98,Get-off time (s) vs. alignment avg,0.1408,0.0073
+55989,Defensive line,DL,2023,795,Get-off time (s) vs. alignment avg,0.109,-0.0484
+55991,Defensive line,DL,2023,824,Get-off time (s) vs. alignment avg,-0.0684,0.0198
+55995,Defensive line,DL,2023,384,Get-off time (s) vs. alignment avg,0.0842,0.0387
+56001,Defensive line,DL,2023,149,Get-off time (s) vs. alignment avg,-0.0809,-0.0293
+56026,Defensive line,DL,2023,98,Get-off time (s) vs. alignment avg,0.0608,-0.0367
+56038,Defensive line,DL,2023,209,Get-off time (s) vs. alignment avg,0.024,-0.028
+56059,Defensive line,DL,2023,112,Get-off time (s) vs. alignment avg,0.1245,0.063
+56078,Defensive line,DL,2023,914,Get-off time (s) vs. alignment avg,0.0081,0.0355
+56096,Defensive line,DL,2023,49,Get-off time (s) vs. alignment avg,-0.003,0.0783
+56218,Defensive line,DL,2023,201,Get-off time (s) vs. alignment avg,-0.0362,0.004
+56456,Defensive line,DL,2023,92,Get-off time (s) vs. alignment avg,-0.1334,-0.0156
+56461,Defensive line,DL,2023,160,Get-off time (s) vs. alignment avg,0.1524,-0.0466
+56497,Defensive line,DL,2023,596,Get-off time (s) vs. alignment avg,0.0539,-0.0046
+56510,Defensive line,DL,2023,49,Get-off time (s) vs. alignment avg,-0.046,0.013
+56514,Defensive line,DL,2023,129,Get-off time (s) vs. alignment avg,0.1116,0.0683
+56571,Defensive line,DL,2023,113,Get-off time (s) vs. alignment avg,0.0197,0.0374
+57136,Defensive line,DL,2024,1034,Get-off time (s) vs. alignment avg,-0.0315,-0.0101
+57137,Defensive line,DL,2024,682,Get-off time (s) vs. alignment avg,0.0765,-0.0253
+57140,Defensive line,DL,2024,1236,Get-off time (s) vs. alignment avg,-0.0615,-0.0153
+57142,Defensive line,DL,2024,726,Get-off time (s) vs. alignment avg,-0.1245,-0.0287
+57148,Defensive line,DL,2024,459,Get-off time (s) vs. alignment avg,-0.0148,0.02
+57156,Defensive line,DL,2024,498,Get-off time (s) vs. alignment avg,-0.0644,0.0143
+57159,Defensive line,DL,2024,496,Get-off time (s) vs. alignment avg,0.0638,0.0778
+57160,Defensive line,DL,2024,791,Get-off time (s) vs. alignment avg,-0.0726,-0.0293
+57169,Defensive line,DL,2024,433,Get-off time (s) vs. alignment avg,-0.0454,0.0718
+57177,Defensive line,DL,2024,285,Get-off time (s) vs. alignment avg,0.0119,-0.0352
+57215,Defensive line,DL,2024,609,Get-off time (s) vs. alignment avg,-0.002,-0.0299
+57216,Defensive line,DL,2024,169,Get-off time (s) vs. alignment avg,0.0581,0.0233
+57218,Defensive line,DL,2024,214,Get-off time (s) vs. alignment avg,0.1074,0.0598
+57226,Defensive line,DL,2024,253,Get-off time (s) vs. alignment avg,0.0446,0.0402
+57230,Defensive line,DL,2024,342,Get-off time (s) vs. alignment avg,-0.1388,0.0358
+57265,Defensive line,DL,2024,535,Get-off time (s) vs. alignment avg,0.0778,-0.0312
+57289,Defensive line,DL,2024,211,Get-off time (s) vs. alignment avg,-0.0362,-0.0217
+57309,Defensive line,DL,2024,132,Get-off time (s) vs. alignment avg,-0.0139,0.0018
+57317,Defensive line,DL,2024,58,Get-off time (s) vs. alignment avg,0.0839,0.0783
+57334,Defensive line,DL,2024,216,Get-off time (s) vs. alignment avg,-0.0242,-0.0116
+57342,Defensive line,DL,2024,180,Get-off time (s) vs. alignment avg,0.0197,-0.0254
+57356,Defensive line,DL,2024,82,Get-off time (s) vs. alignment avg,0.1701,-0.0222
+57372,Defensive line,DL,2024,461,Get-off time (s) vs. alignment avg,0.0247,0.0294
+57434,Defensive line,DL,2024,211,Get-off time (s) vs. alignment avg,0.0575,0.0061
+57436,Defensive line,DL,2024,225,Get-off time (s) vs. alignment avg,0.1157,-0.0028
+58230,Defensive line,DL,2025,245,Get-off time (s) vs. alignment avg,0.0914,0.0241
+58248,Defensive line,DL,2025,260,Get-off time (s) vs. alignment avg,0.0571,0.0798
+58249,Defensive line,DL,2025,402,Get-off time (s) vs. alignment avg,0.0527,-0.0027
+58256,Defensive line,DL,2025,415,Get-off time (s) vs. alignment avg,0.026,0.0281
+58257,Defensive line,DL,2025,136,Get-off time (s) vs. alignment avg,-0.0124,0.022
+58270,Defensive line,DL,2025,246,Get-off time (s) vs. alignment avg,0.022,0.0363
+58271,Defensive line,DL,2025,342,Get-off time (s) vs. alignment avg,0.0341,0.0124
+58282,Defensive line,DL,2025,159,Get-off time (s) vs. alignment avg,-0.0223,0.0286
+58283,Defensive line,DL,2025,344,Get-off time (s) vs. alignment avg,0.1133,0.0101
+58314,Defensive line,DL,2025,240,Get-off time (s) vs. alignment avg,0.0848,0.0677
+58316,Defensive line,DL,2025,55,Get-off time (s) vs. alignment avg,0.0222,0.01
+58318,Defensive line,DL,2025,163,Get-off time (s) vs. alignment avg,0.0324,0.0337
+58328,Defensive line,DL,2025,176,Get-off time (s) vs. alignment avg,0.0163,0.0267
+58329,Defensive line,DL,2025,119,Get-off time (s) vs. alignment avg,-0.0194,-0.0049
+58330,Defensive line,DL,2025,50,Get-off time (s) vs. alignment avg,-0.0598,0.055
+58340,Defensive line,DL,2025,113,Get-off time (s) vs. alignment avg,-0.0361,0.0464
+58342,Defensive line,DL,2025,130,Get-off time (s) vs. alignment avg,0.0881,0.0522
+58344,Defensive line,DL,2025,113,Get-off time (s) vs. alignment avg,0.1982,-0.0217
+58348,Defensive line,DL,2025,215,Get-off time (s) vs. alignment avg,0.0893,0.0364
+58353,Defensive line,DL,2025,58,Get-off time (s) vs. alignment avg,0.0635,0.0296
+58362,Defensive line,DL,2025,297,Get-off time (s) vs. alignment avg,-0.0379,0.0095
+58369,Defensive line,DL,2025,189,Get-off time (s) vs. alignment avg,0.1028,0.0803
+58381,Defensive line,DL,2025,68,Get-off time (s) vs. alignment avg,0.0613,0.0006
+58403,Defensive line,DL,2025,173,Get-off time (s) vs. alignment avg,-0.0929,0.0494
+58415,Defensive line,DL,2025,55,Get-off time (s) vs. alignment avg,-0.0681,0.0343
+58458,Defensive line,DL,2025,142,Get-off time (s) vs. alignment avg,-0.0682,0.0529
+58486,Defensive line,DL,2025,71,Get-off time (s) vs. alignment avg,0.06,0.0747
+58810,Defensive line,DL,2025,63,Get-off time (s) vs. alignment avg,0.1948,0.0358
+58825,Defensive line,DL,2025,48,Get-off time (s) vs. alignment avg,0.0543,0.0319

@@ -1,0 +1,4 @@
+group,outcome,better,qualifying_plays,players_any,players_>=30_plays,median_plays,outcome_mean,outcome_sd
+Pass catchers (WR/TE),"Separation at throw, yd vs. route/alignment avg",higher,37816,116,96,269.0,0.010364949152294724,0.278400707576892
+Offensive line,Pressure prob. allowed vs. alignment avg,lower,46492,89,74,542.0,0.0035568229508954998,0.025820792004522825
+Defensive line,Get-off time (s) vs. alignment avg,lower,33417,98,85,216.0,0.018420927802968067,0.07391840654383944

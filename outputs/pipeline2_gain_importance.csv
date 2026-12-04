@@ -1,0 +1,101 @@
+group,feature,share_of_gain,source
+Pass catchers (WR/TE),is_TE,0.0,position
+Pass catchers (WR/TE),combine_height,0.07948944254157408,traditional
+Pass catchers (WR/TE),combine_weight,0.09417695588293835,traditional
+Pass catchers (WR/TE),hand_size,0.024700432362352587,traditional
+Pass catchers (WR/TE),arm_length,0.03551378628342098,traditional
+Pass catchers (WR/TE),wing_span,0.03730092265867414,traditional
+Pass catchers (WR/TE),forty,0.03270011947164563,traditional
+Pass catchers (WR/TE),ten_yd_split,0.02577980820074664,traditional
+Pass catchers (WR/TE),vertical,0.028330224324797308,traditional
+Pass catchers (WR/TE),broad_jump,0.026142673817650314,traditional
+Pass catchers (WR/TE),three_cone,0.035673102128817406,traditional
+Pass catchers (WR/TE),short_shuttle,0.03526592107800764,traditional
+Pass catchers (WR/TE),bench_reps,0.0210332637600512,traditional
+Pass catchers (WR/TE),trk40_time_10yd,0.0,tracking
+Pass catchers (WR/TE),trk40_time_40yd,0.02961426623711208,tracking
+Pass catchers (WR/TE),trk40_time_to_peak,0.030334423046486456,tracking
+Pass catchers (WR/TE),trk40_dist_to_90pct,0.02588211111526092,tracking
+Pass catchers (WR/TE),trk40_dist_1s,0.0234251135560402,tracking
+Pass catchers (WR/TE),trk40_peak_speed,0.02318912545392444,tracking
+Pass catchers (WR/TE),trk40_peak_accel,0.02591879139504061,tracking
+Pass catchers (WR/TE),trkSS_peak_speed,0.04241088023602843,tracking
+Pass catchers (WR/TE),trkSS_peak_accel,0.037540562664399674,tracking
+Pass catchers (WR/TE),trkSS_peak_decel,0.013707413997607974,tracking
+Pass catchers (WR/TE),trkSS_moving_time,0.03963149276788952,tracking
+Pass catchers (WR/TE),trk3C_peak_speed,0.021204336218960895,tracking
+Pass catchers (WR/TE),trk3C_peak_accel,0.0,tracking
+Pass catchers (WR/TE),trk3C_peak_decel,0.04635216486954559,tracking
+Pass catchers (WR/TE),trk3C_moving_time,0.021466964966769503,tracking
+Pass catchers (WR/TE),trkSK_speed_z,0.017241285460289704,tracking
+Pass catchers (WR/TE),trkSK_accel_z,0.034414845030345156,tracking
+Pass catchers (WR/TE),trkSK_decel_z,0.021079308576743873,tracking
+Pass catchers (WR/TE),trkSK_speed_z_best,0.035816290062202105,tracking
+Pass catchers (WR/TE),trkSK_top_speed,0.03466397183467658,tracking
+Pass catchers (WR/TE),trkSK_n_drills,0.0,tracking
+Offensive line,combine_height,0.031272091845311094,traditional
+Offensive line,combine_weight,0.03920507280516857,traditional
+Offensive line,hand_size,0.0460952990789927,traditional
+Offensive line,arm_length,0.026530244018193944,traditional
+Offensive line,wing_span,0.031889090207530627,traditional
+Offensive line,forty,0.04138214671946135,traditional
+Offensive line,ten_yd_split,0.026559934649524053,traditional
+Offensive line,vertical,0.025177426322309765,traditional
+Offensive line,broad_jump,0.027016155620913557,traditional
+Offensive line,three_cone,0.018311636847095813,traditional
+Offensive line,short_shuttle,0.028103465209441972,traditional
+Offensive line,bench_reps,0.04016519414867476,traditional
+Offensive line,trk40_time_10yd,0.023208782345949346,tracking
+Offensive line,trk40_time_40yd,0.020668705869858663,tracking
+Offensive line,trk40_time_to_peak,0.03438000401502762,tracking
+Offensive line,trk40_dist_to_90pct,0.034948959662772054,tracking
+Offensive line,trk40_dist_1s,0.031023503101233516,tracking
+Offensive line,trk40_peak_speed,0.03153497619555687,tracking
+Offensive line,trk40_peak_accel,0.02925574793309861,tracking
+Offensive line,trkSS_peak_speed,0.03279684382333646,tracking
+Offensive line,trkSS_peak_accel,0.01809613966695389,tracking
+Offensive line,trkSS_peak_decel,0.020860127985513347,tracking
+Offensive line,trkSS_moving_time,0.020558910875611913,tracking
+Offensive line,trk3C_peak_speed,0.024132765028912317,tracking
+Offensive line,trk3C_peak_accel,0.02152867740931291,tracking
+Offensive line,trk3C_peak_decel,0.019105186735305122,tracking
+Offensive line,trk3C_moving_time,0.040361683701300444,tracking
+Offensive line,trkSK_speed_z,0.05150611493053201,tracking
+Offensive line,trkSK_accel_z,0.03331010505314958,tracking
+Offensive line,trkSK_decel_z,0.022888341199907913,tracking
+Offensive line,trkSK_speed_z_best,0.024109212820297085,tracking
+Offensive line,trkSK_top_speed,0.032114344731241716,tracking
+Offensive line,trkSK_n_drills,0.051903109442510406,tracking
+Defensive line,combine_height,0.02604870028569205,traditional
+Defensive line,combine_weight,0.028987420864142986,traditional
+Defensive line,hand_size,0.018788460317944476,traditional
+Defensive line,arm_length,0.009014012741881548,traditional
+Defensive line,wing_span,0.037453088215446094,traditional
+Defensive line,forty,0.04114183679699428,traditional
+Defensive line,ten_yd_split,0.011409158959203481,traditional
+Defensive line,vertical,0.053631154606185685,traditional
+Defensive line,broad_jump,0.027260327420606516,traditional
+Defensive line,three_cone,0.016996117226104942,traditional
+Defensive line,short_shuttle,0.09110778532047353,traditional
+Defensive line,bench_reps,0.013979207937919208,traditional
+Defensive line,trk40_time_10yd,0.04366005931343812,tracking
+Defensive line,trk40_time_40yd,0.022784967276917034,tracking
+Defensive line,trk40_time_to_peak,0.028164459305359813,tracking
+Defensive line,trk40_dist_to_90pct,0.02727826146531002,tracking
+Defensive line,trk40_dist_1s,0.0378269270137686,tracking
+Defensive line,trk40_peak_speed,0.025033091135922197,tracking
+Defensive line,trk40_peak_accel,0.026339928949312055,tracking
+Defensive line,trkSS_peak_speed,0.020860776730808193,tracking
+Defensive line,trkSS_peak_accel,0.025232349429836185,tracking
+Defensive line,trkSS_peak_decel,0.027156950927513402,tracking
+Defensive line,trkSS_moving_time,0.0194634083564447,tracking
+Defensive line,trk3C_peak_speed,0.01929986441466035,tracking
+Defensive line,trk3C_peak_accel,0.017948395487052866,tracking
+Defensive line,trk3C_peak_decel,0.03769218515960403,tracking
+Defensive line,trk3C_moving_time,0.017151558917722798,tracking
+Defensive line,trkSK_speed_z,0.042608221382956626,tracking
+Defensive line,trkSK_accel_z,0.06038909645441601,tracking
+Defensive line,trkSK_decel_z,0.03870205281336098,tracking
+Defensive line,trkSK_speed_z_best,0.022787994718686963,tracking
+Defensive line,trkSK_top_speed,0.05219110935491895,tracking
+Defensive line,trkSK_n_drills,0.01161107069939531,tracking
