@@ -2,8 +2,6 @@
 
 *NFL Big Data Bowl 2027 · University Track · Jose De Leon, Rylan Van Komen, Nick Austin*
 
-> **Draft status:** the numbers below come from our executed notebook (`combine_to_game_performance.ipynb`, run December 3, 2026). Before submitting: upload the notebook as a public Kaggle Notebook and attach it, upload the three figures from `outputs/`, and stay under 2,000 words and fewer than 10 tables or figures.
-
 ## Motivation
 
 Teams already have the stopwatch: 40 time, 10-yard split, shuttle, three-cone, vertical, broad. The Combine's 10 Hz sensors record much more: how fast a player accelerates, how hard he stops, and how he moves through the position drills that never produce a single official number. The question for a front office is practical. **When we have the tracking, does it tell us anything about a rookie's regular-season play that the stopwatch does not?**
@@ -108,7 +106,7 @@ With 85 players and 33 correlated features, trees split that one signal into noi
 
 ## Appendix: code and reproducibility
 
-**Notebook:** [public Kaggle Notebook: link to be added]. It is the same code as `combine_to_game_performance.ipynb` in our repository: <https://github.com/JDeleon2342/Stat486-Kaggle-Project>.
+**Code:** the attached public Kaggle Notebook. It is the same code as `combine_to_game_performance.ipynb` in our repository: <https://github.com/JDeleon2342/Stat486-Kaggle-Project>.
 
 **Run locally:**
 ```bash
@@ -116,4 +114,4 @@ uv sync
 uv run jupyter nbconvert --to notebook --execute --inplace combine_to_game_performance.ipynb
 ```
 
-On Kaggle, the notebook reads `/kaggle/input/nfl-big-data-bowl-2027` automatically. Seed 307, 5-fold x 10-repeat CV; all tables are written to `outputs/`.
+On Kaggle, the notebook finds the competition data under `/kaggle/input` automatically. Seed 307, 5-fold x 10-repeat CV; all tables are written to `outputs/`.

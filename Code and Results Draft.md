@@ -13,7 +13,7 @@
 | Figures | [`outputs/fig1_r2_by_group_and_pipeline.png`](outputs/fig1_r2_by_group_and_pipeline.png), [`outputs/fig2_drill_translation_correlations.png`](outputs/fig2_drill_translation_correlations.png), [`outputs/fig3_best_tracking_feature_scatter.png`](outputs/fig3_best_tracking_feature_scatter.png) |
 | Pipeline prediction files | [`outputs/pipeline1_predictions.csv`](outputs/pipeline1_predictions.csv), [`outputs/pipeline2_predictions.csv`](outputs/pipeline2_predictions.csv) |
 | Environment | [`pyproject.toml`](pyproject.toml) and [`uv.lock`](uv.lock); `xgboost` and `nbconvert` are now locked dependencies |
-| Kaggle Writeup draft | [`Kaggle Writeup Draft.md`](Kaggle%20Writeup%20Draft.md) |
+| Kaggle Writeup | [`Kaggle Writeup.md`](Kaggle%20Writeup.md) |
 | Earlier work | [`kaggle_pipeline.ipynb`](kaggle_pipeline.ipynb) (first pipeline, career starts), [`working_investigation_python.ipynb`](working_investigation_python.ipynb) and [`Evidence and Interpretation.md`](Evidence%20and%20Interpretation.md) (XGBoost, career starts) |
 
 ### What changed since the last checkpoint
@@ -120,7 +120,7 @@ uv run jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor
 - the actual regular-season outcome;
 - the out-of-fold prediction, averaged over 10 CV repeats, so no player is predicted by a model that saw him.
 
-**Kaggle entry:** the draft write-up is [`Kaggle Writeup Draft.md`](Kaggle%20Writeup%20Draft.md). The notebook reads `/kaggle/input/nfl-big-data-bowl-2027` automatically, so it can be attached as the public Kaggle Notebook without changes.
+**Kaggle entry:** the draft write-up is [`Kaggle Writeup.md`](Kaggle%20Writeup.md). The notebook finds the competition data under `/kaggle/input` automatically, so it can be attached as the public Kaggle Notebook without changes.
 
 ### Next steps
 
