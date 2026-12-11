@@ -4,6 +4,37 @@
 **Team:** Rylan Van Komen, Jose De Leon, Nick Austin  
 **Repository:** [JDeleon2342/Stat486-Kaggle-Project](https://github.com/JDeleon2342/Stat486-Kaggle-Project) 
 
+## **0\. Set up and run steps**
+
+1. Install [uv](https://docs.astral.sh/uv/). Python 3.13 or newer is required; uv can install it for you.
+2. Clone the repository and build the environment from the committed `pyproject.toml` and `uv.lock`:
+   ```bash
+   git clone https://github.com/JDeleon2342/Stat486-Kaggle-Project.git
+   cd Stat486-Kaggle-Project
+   uv sync
+   ```
+3. macOS only: XGBoost needs the OpenMP runtime:
+   ```bash
+   brew install libomp
+   ```
+4. Download the data from the competition's [Data tab](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/data). You must join the competition first. Create a `data/` folder in the repository root and put these files in it:
+   - `combine_results.csv`
+   - `combine_tracking.csv`
+   - `player_play.csv`
+   - `games.csv`
+   - `players.csv`
+   - `player_career_successes.csv` (only needed for the earlier pipelines)
+
+   The data is not included in this repository: it is for non-commercial use only, and `data/` is listed in `.gitignore`.
+
+## Run
+
+From the repository root, run the final notebook. It runs both pipelines (about 1–2 minutes):
+
+```bash
+uv run jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=1200 combine_to_game_performance.ipynb
+```
+
 ## **1\. Project question and purpose**
 
 **Research question:** Can data collected during the NFL Combine help explain or predict future NFL performance, and can tracking data reveal useful insights beyond traditional Combine measurements?
