@@ -2,6 +2,7 @@
 
 **Date:** October 27, 2026  
 **Team:** Rylan Van Komen, Jose De Leon, Nick Austin  
+**Final project report:** [report.md](report.md)
 **Repository:** [JDeleon2342/Stat486-Kaggle-Project](https://github.com/JDeleon2342/Stat486-Kaggle-Project) 
 
 ## **0\. Set up and run steps**
